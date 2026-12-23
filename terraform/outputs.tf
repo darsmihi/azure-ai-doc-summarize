@@ -20,5 +20,5 @@ output "container_app_name" {
 
 output "live_app_url" {
   description = "Public HTTPS Swagger UI endpoint"
-  value       = "https://${azurerm_container_app.app.ingress[0].fqdn}/docs"
+  value       = "https://${azurerm_container_app.app.ingress[0].fqdn}"
 }
