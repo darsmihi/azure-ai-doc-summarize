@@ -2,7 +2,6 @@
 venv_ai/
 .venv/
 __pycache__/
-*.png
 **/.terraform/*
 *.tfstate
 *.tfstate.*
