@@ -5,9 +5,9 @@ on:
         branches: [main]
 
 env:
-  ACR_NAME: acraisummarizer2003
-  RESOURCE_GROUP: rg-ai-summarizer-2003
-  CONTAINER_APP_NAME: ca-ai-summarizer-2003
+  ACR_NAME: acraisummarizer6445
+  RESOURCE_GROUP: rg-ai-summarizer-6445
+  CONTAINER_APP_NAME: ca-ai-summarizer-6445
 
 jobs:
     build-and-deploy:
